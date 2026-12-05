@@ -41,9 +41,8 @@
       // TODO: Datum ergänzen (date: "JJJJ-MM-TT"), dann erscheint es oben in der Liste.
       title: "Neues Vorstandsleitungsteam",
       text: [
-        "Nach dem Ausscheiden der Chorleiterin Alexandra Deibel hat auch Oliver Deibel sein Amt als 1. Vorstand niedergelegt. In der einberufenen Mitgliederversammlung am 20.03.2026 wurde ein neuer Vorstand gebildet.",
-        "Zusätzlich wurde die Satzung aktualisiert und die Verteilung von Rollen und Aufgaben neu geregelt.",
-        "Der Verein dankt Oliver Deibel für seine langjährige Tätigkeit im Vorstand. Er bleibt dem Chor als aktiver Sänger erhalten."
+        "In der einberufenen Mitgliederversammlung am 20.03.2026 wurde ein neuer Vorstand gebildet.",
+        "Zusätzlich wurde die Satzung aktualisiert und die Verteilung von Rollen und Aufgaben neu geregelt."
       ]
     }
   ];
